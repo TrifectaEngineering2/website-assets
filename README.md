@@ -92,10 +92,12 @@ Files already live stay where they are (moving them would break links). `archive
 |---|---|
 | `te-team-alec-v6.jpg` | LIVE: meet-the-team |
 | `te-team-brandon-v6.jpg` | LIVE: meet-the-team |
+| `te-team-james-v6.jpg` | kept: previous photo (live one is v8) |
 | `te-team-james-v8.jpg` | LIVE: meet-the-team |
 | `te-team-jerry-v6.jpg` | LIVE: meet-the-team |
 | `te-team-joe-v6.jpg` | LIVE: meet-the-team |
 | `te-team-matthew-v6.jpg` | LIVE: meet-the-team |
+| `te-team-melissa-v6.jpg` | kept: previous photo (live one is v8) |
 | `te-team-melissa-v8.jpg` | LIVE: meet-the-team |
 | `te-team-michele-v6.jpg` | LIVE: meet-the-team |
 | `te-team-steve-v6.jpg` | LIVE: meet-the-team |
