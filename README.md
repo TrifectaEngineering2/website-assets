@@ -165,6 +165,13 @@ Files already live stay where they are (moving them would break links). `archive
 |---|---|
 | `oasis-ui.js` | LIVE: power-oasis-core, power-oasis-medical |
 
+### Email signatures (do not move)
+
+| File | Status |
+|---|---|
+| `logo-signature.png` | LIVE: everyone's email signature (Outlook/Gmail load it from this address) |
+| `accent-trace.png` | LIVE: everyone's email signature accent line |
+
 ### Site plumbing (do not remove)
 
 | File | Status |
