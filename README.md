@@ -142,7 +142,6 @@ Files already live stay where they are (moving them would break links). `archive
 
 | File | Status |
 |---|---|
-| `contact_v6.jpg` | kept: new upload 12/08, not on a page yet |
 | `render-oasis-core-handle.webp` | LIVE: all pages |
 | `render-oasis-core-handle@2x.webp` | LIVE: cerberus, eyetrain, intersection-core, power-oasis, power-oasis-core, power-oasis-medical, products, sterileye |
 | `te-car-intersection-core-oasis-v1.webp` | LIVE: all pages |
