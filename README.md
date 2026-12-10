@@ -16,7 +16,7 @@ Images, video, 3D models, fonts and documents for **www.trifectaengineering.com*
 | `models/` | 3D .glb models |
 | `docs/` | other PDFs (Culture & Mission, brochures) |
 
-Files already live stay where they are (moving them would break links). `archive/` holds files no page uses, kept for reference (moved 12/07/2026).
+Files already live stay where they are (moving them would break links). Files no page uses were removed from this repo on 12/10/2026; an offline copy is kept.
 
 ## What is here (12/07/2026)
 
